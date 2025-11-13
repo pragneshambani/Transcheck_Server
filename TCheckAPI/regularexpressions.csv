@@ -1,0 +1,9 @@
+Id,Bank,Expression,Color,TransactionType,TransactionTemplate
+1,HDFC,Sent\s+Rs\.(?<amount>\d+\.?\d*)\s*From\s+(?<from>.+?)\s*To\s+(?<to>.+?)\s*On\s+(?<date>\d{2}\/\d{2}\/\d{2})\s*Ref\s+(?<ref>\d+),#f7f265 ,Sent ,HDFC Template 1
+2,HDFC,"Credit Alert!\s*Rs\.?\s*(?<amount>[\d,]+(?:\.\d{2})?)\s+credited to\s+(?<to>[A-Za-z\s\/&]+A\/c\s+\w+)\s+on\s+(?<date>\d{2}-\d{2}-\d{2})\s+from\s+VPA\s+(?<from>[\w.\-@]+)\s+\(UPI\s+(?<ref>\d+)\)",#f7f019,Received,HDFC Template 2
+3,ICICI,"^(?<from>[A-Z]+ Bank).*?Rs ?(?<amount>\d+\.\d+).*?on (?<date>\d{1,2}-[A-Za-z]{3}-\d{2}); (?<to>[A-Z ]+?) credited.*?UPI:(?<ref>\d+)",#c8f7cb,Sent,ICICI Template 1
+4,ICICI,^(?<from>[\w\s]+Acct\s+\w+)\s+debited for Rs\s+(?<amount>[\d.]+)\s+on\s+(?<date>\d{2}-[A-Za-z]{3}-\d{2});\s+(?<to>.+?)\s+credited\.\s+UPI:(?<ref>\d+), #aed6b0 ,Sent,ICICI Template 2
+5,ICICI,Acct\s+(?<to>XX\d+).*?Rs\s+(?<amount>\d+\.\d{2}).*?on\s+(?<date>\d{2}-[A-Za-z]{3}-\d{2}).*?from\s+(?<from>[A-Z\s]+).*?UPI:(?<ref>\d{12}),#facac0 ,Received,ICICI Template 3
+6,IndusInd,Your\s+(?<to>IndusInd Account\s+\w+)\s+has been credited for INR\s+(?<amount>\d+)\s+towards N\/(?<ref>[A-Z0-9]+)\/[A-Z0-9]+\/(?<from>.+?)\./i,#5caa11 ,Received,IndusInd Template 1
+7,IndusInd,Your\s+(?<to>IndusInd Account\s+\w+)\s+has been debited for INR\s+(?<amount>\d+)\s+towards N\/(?<ref>[A-Z0-9]+)\/[A-Z0-9]+\/(?<from>.+?)\./i,#ffdb02 ,Sent,IndusInd Template 2
+8,SBI,A\/C\s(?<from>\w+)\sdebited by\s(?<amount>\d+(?:\.\d+)?)\son date\s(?<date>\d{2}[A-Za-z]{3}\d{2})\strf to\s(?<to>.+?)\sRefno\s(?<ref>\d+),#8c4ef0 ,Sent,SBI Template 1
